@@ -1,0 +1,16 @@
+# Sistema operacional e IDEs
+.DS_Store
+Thumbs.db
+.metadata/
+.idea/
+*.iml
+
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Build
+node_modules/
+dist/
+target/

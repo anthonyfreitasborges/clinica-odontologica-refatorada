@@ -1,0 +1,46 @@
+.clinical-back { display: inline-block; margin-bottom: 12px; }
+.clinical-summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.clinical-summary div { display: grid; gap: 3px; }
+.clinical-summary strong { color: #76001c; font-size: 1.07rem; }
+.clinical-summary span, .clinical-card-heading span, .clinical-card-heading small { color: #675e5f; font-size: .78rem; }
+.clinical-section { margin-top: 20px; }
+.clinical-section__heading, .clinical-card-heading { display: flex; align-items: start; justify-content: space-between; gap: 12px; }
+.clinical-section__heading { align-items: center; margin-bottom: 9px; }
+.clinical-section__heading h2 { margin: 0; }
+.clinical-section__heading button, .clinical-card-heading button { padding: 7px 11px; font-size: .76rem; }
+.clinical-info { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
+.clinical-info strong { color: #76001c; font-size: .82rem; }
+.clinical-info p, .clinical-list p { margin: 5px 0 0; color: #403a3b; font-size: .84rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.clinical-list { display: grid; gap: 10px; }
+.clinical-list h3 { margin: 0; color: #76001c; font: 700 1.12rem 'Playfair Display', Georgia, serif; }
+.clinical-list article > p { margin-top: 12px; }
+.clinical-form { display: grid; gap: 12px; margin-bottom: 12px; }
+.clinical-form h2 { margin: 0; }
+.clinical-form > p { margin: 0; color: #675e5f; font-size: .82rem; }
+.clinical-form textarea { min-height: 85px; }
+.clinical-return { padding-top: 10px; border-top: 1px solid #e9ded4; }
+.clinical-card-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.clinical-card-actions button { padding: 7px 11px; font-size: .76rem; }
+.clinical-reviews { margin-top: 15px; padding-top: 12px; border-top: 1px solid #e9ded4; }
+.clinical-reviews h4 { margin: 0 0 8px; color: #76001c; font-size: .85rem; }
+.clinical-reviews > div { padding: 8px 0; border-top: 1px solid #eee8e1; }
+.clinical-reviews > div > div { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.clinical-reviews strong { font-size: .8rem; }
+.clinical-reviews button { padding: 4px 8px; font-size: .72rem; }
+.clinical-reviews p { margin-top: 4px; }
+.clinical-treatment-filters { margin-bottom: 13px; }
+.clinical-treatment-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.clinical-treatment-grid .secretary-panel { display: grid; align-content: start; gap: 10px; }
+.clinical-treatment-grid h2 { margin: 0; }
+.clinical-treatment-grid p { margin: 0; color: #494244; font-size: .83rem; }
+.clinical-treatment-grid .clinical-card-actions { margin-top: 3px; }
+.clinical-treatment-grid .clinical-card-actions a { display: inline-flex; align-items: center; padding: 7px 11px; border: 1px solid #a37951; border-radius: 3px; background: #fff; color: #76001c; font-size: .76rem; text-decoration: none; }
+.clinical-treatment-grid .clinical-card-actions a:hover { background: #fff2e5; }
+.dentist-patient-search { width: min(100%, 420px); margin-bottom: 14px; }
+@media (max-width: 760px) {
+  .clinical-info { grid-template-columns: 1fr; gap: 10px; }
+  .clinical-summary { align-items: start; flex-direction: column; }
+  .clinical-section { margin-top: 15px; }
+  .clinical-section__heading button { flex: none; }
+  .clinical-treatment-grid { grid-template-columns: 1fr; }
+}

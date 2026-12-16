@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ClinicaodontologicaApplication<clinicaodontologica>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.stravarengoefreitas.clinicaodontologica.ClinicaodontologicaApplication",
+            "projectName": "clinicaodontologica",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

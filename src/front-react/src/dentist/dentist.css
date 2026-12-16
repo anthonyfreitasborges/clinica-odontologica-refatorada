@@ -1,0 +1,154 @@
+.dentist-page { padding-top: 22px; }
+.dentist-stats .secretary-stat { border-top: 3px solid #b98b2d; }
+.dentist-quick-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.dentist-quick-links a { display: grid; gap: 7px; min-width: 0; padding: 19px 20px; border: 1px solid #ded6cf; border-radius: 4px; background: #fff; color: #2c292b; text-decoration: none; }
+.dentist-quick-links a:hover { border-color: #76001c; }
+.dentist-quick-links strong { color: #76001c; font: 700 1.25rem 'Playfair Display', Georgia, serif; }
+.dentist-quick-links span { color: #625a5b; font-size: .85rem; }
+.dentist-quick-links b { color: #76001c; font-size: .82rem; }
+.dentist-tabs { display: flex; gap: 16px; margin-bottom: 14px; border-bottom: 1px solid #e0d5c9; }
+.dentist-tabs button { padding: 9px 4px; border: 0; border-bottom: 3px solid transparent; background: transparent; color: #51484a; font-size: .85rem; }
+.dentist-tabs button[aria-selected="true"] { border-bottom-color: #76001c; color: #76001c; font-weight: 700; }
+.dentist-tabs button:hover:not(:disabled) { background: transparent; color: #76001c; box-shadow: none; }
+.dentist-name-search { width: min(100%, 380px); margin: 0 0 14px; }
+.dentist-name-search label { display: block; margin-bottom: 5px; color: #363033; font-size: .8rem; font-weight: 700; }
+.dentist-name-search > div { display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 10px; border: 1px solid #d7cfc6; border-radius: 4px; background: #fff; }
+.dentist-name-search > div:focus-within { outline: 3px solid #d4a12e; outline-offset: 1px; }
+.dentist-name-search svg { flex: none; color: #6b6061; }
+.dentist-name-search input { flex: 1; width: 100%; min-width: 0; padding: 9px 0; border: 0; outline: 0; background: transparent; color: #272326; font: 400 .85rem 'DM Sans', sans-serif; }
+.dentist-name-search input::-webkit-search-cancel-button { display: none; }
+.dentist-name-search button { flex: none; padding: 5px; border: 0; background: transparent; color: #76001c; font-size: .76rem; font-weight: 700; }
+.dentist-name-search button:hover { background: #fff2e5; }
+.dentist-appointment-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.dentist-appointment { display: grid; gap: 13px; }
+.dentist-appointment__main { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+.dentist-appointment h2 { margin: 0 0 3px; font-size: 1.13rem; }
+.dentist-appointment p { margin: 0; color: #5d5556; font-size: .84rem; }
+.dentist-appointment__details { display: flex; gap: 20px; padding-top: 9px; border-top: 1px solid #eee4d9; }
+.dentist-appointment__details span { display: grid; gap: 2px; font-size: .84rem; font-weight: 700; }
+.dentist-appointment__details small { color: #6b6061; font-size: .7rem; font-weight: 400; }
+.dentist-appointment__actions { display: flex; gap: 8px; }
+.dentist-appointment__actions button { padding: 8px 12px; }
+.dentist-appointment__actions .secretary-button { display: inline-flex; align-items: center; padding: 8px 12px; }
+.dentist-period { margin-bottom: 18px; padding: 16px 19px; }
+.dentist-period h2 { margin: 0 0 13px; padding-left: 12px; border-left: 3px solid #b98b2d; color: #76001c; font: 700 1.3rem 'Playfair Display', Georgia, serif; }
+.dentist-period__fields { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.1fr) auto auto; align-items: end; gap: 18px; }
+.dentist-period .secretary-field { font-size: .82rem; }
+.dentist-period .secretary-field input { height: 40px; font-size: .88rem; }
+.dentist-period .secretary-button { height: 40px; min-width: 110px; }
+.dentist-period__clear { height: 40px; padding: 0 13px; border: 0; background: transparent; color: #76001c; font-size: .85rem; font-weight: 700; }
+.dentist-period__clear:hover { background: #f9eeee; }
+.dentist-period .secretary-error { margin: 12px 0 0; }
+.dentist-availability-results__heading { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid #cbbda8; }
+.dentist-availability-results__heading h2 { margin: 0; color: #76001c; font: 700 1.32rem 'Playfair Display', Georgia, serif; }
+.dentist-availability-results__heading p { margin: 0; color: #625d5c; font-size: .82rem; white-space: nowrap; }
+.dentist-availability-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px; }
+.dentist-day { display: flex; flex-direction: column; gap: 0; padding: 17px 19px; }
+.dentist-day__header { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-bottom: 11px; }
+.dentist-day__header h3 { margin: 0; color: #76001c; font: 700 1.65rem 'Playfair Display', Georgia, serif; }
+.dentist-day__header p { margin: 1px 0 0; color: #494346; font-size: .84rem; text-transform: capitalize; }
+.dentist-day__header > span { padding: 5px 10px; border: 1px solid #d9b985; border-radius: 5px; background: #fffaf0; color: #754918; font-size: .76rem; white-space: nowrap; }
+.dentist-day__times { display: grid; gap: 10px; padding: 12px 0; border-top: 1px solid #e9ded4; }
+.dentist-day__times > div { display: grid; grid-template-columns: 60px minmax(0, 1fr); align-items: center; gap: 8px; }
+.dentist-day__times > div > strong { color: #76001c; font-size: .89rem; }
+.dentist-day__times > div > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.dentist-day__times small { color: #736b6b; font-size: .74rem; }
+.dentist-time { padding: 4px 10px; border: 1px solid #d8bc99; border-radius: 4px; color: #302b2c; font-size: .82rem; }
+.dentist-day__footer { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 43px; margin-top: auto; padding-top: 11px; border-top: 1px solid #e9ded4; }
+.dentist-day__locked { display: flex; align-items: center; gap: 10px; min-width: 0; color: #595255; }
+.dentist-day__locked > svg { flex: none; }
+.dentist-day__locked span { display: grid; gap: 2px; }
+.dentist-day__locked strong { font-size: .73rem; }
+.dentist-day__locked small { color: #6a6264; font-size: .7rem; }
+.dentist-day__actions { display: flex; align-items: center; gap: 7px; margin-left: auto; }
+.dentist-day__actions button { display: inline-flex; align-items: center; gap: 5px; min-height: 33px; padding: 5px 9px; font-size: .76rem; }
+.dentist-day__actions button svg { width: 16px; height: 16px; }
+.dentist-day__actions .dentist-delete { border: 0; background: transparent; color: #b31532; }
+.dentist-day__actions .dentist-delete:hover { background: #fff0f0; }
+.dentist-day__actions button:disabled { border-color: #d5d2d2; background: #f3f3f3; color: #98999c; cursor: not-allowed; }
+.dentist-availability-note { display: flex; align-items: center; gap: 8px; margin: 17px 0 0; padding-top: 11px; border-top: 1px solid #ddd2c6; color: #625d5c; font-size: .77rem; }
+.dentist-availability-note svg { color: #b18128; }
+.dentist-dialog { width: min(100%, 560px); max-height: calc(100dvh - 32px); overflow-y: auto; padding: 25px 28px; border-radius: 10px; background: #fff; box-shadow: 0 18px 50px #0005; }
+.dentist-dialog > header { display: flex; justify-content: space-between; gap: 15px; margin-bottom: 18px; }
+.dentist-dialog h2 { margin: 0 0 3px; color: #76001c; font: 700 1.8rem 'Playfair Display', Georgia, serif; }
+.dentist-dialog header p { margin: 0; color: #5c5456; font-size: .86rem; }
+.dentist-dialog header button { align-self: start; padding: 0 2px; border: 0; background: transparent; color: #76001c; font-size: 2rem; line-height: 1; }
+.dentist-dialog header button:hover { background: transparent; box-shadow: none; }
+.dentist-interval { margin-top: 17px; padding: 14px; border: 1px solid #e3d8cf; border-radius: 4px; background: #fffdfa; }
+.dentist-interval h3, .dentist-selected-times h3 { margin: 0; color: #76001c; font-size: .94rem; }
+.dentist-interval p { margin: 2px 0 12px; color: #625b5c; font-size: .77rem; }
+.dentist-interval__fields { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.2fr) auto; align-items: end; gap: 9px; }
+.dentist-interval__fields button { display: inline-flex; align-items: center; gap: 4px; min-height: 36px; padding: 7px 9px; border: 1px solid #a37951; background: #fff; color: #76001c; font-size: .78rem; font-weight: 700; }
+.dentist-interval__fields button:hover { background: #fff2e5; }
+.dentist-interval__fields button svg { width: 15px; height: 15px; }
+.dentist-interval > small { display: block; margin-top: 9px; color: #706767; font-size: .7rem; }
+.dentist-selected-times { margin-top: 16px; }
+.dentist-selected-times h3 span { color: #675f61; font-weight: 400; }
+.dentist-selected-times__row { display: grid; grid-template-columns: 55px minmax(0, 1fr); align-items: start; gap: 9px; margin-top: 9px; }
+.dentist-selected-times__row > strong { padding-top: 5px; color: #76001c; font-size: .78rem; }
+.dentist-selected-times__row > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.dentist-selected-times__row button { display: inline-flex; align-items: center; gap: 8px; padding: 4px 6px 4px 9px; border: 1px solid #d8bc99; background: #fff; color: #302b2c; font-size: .75rem; }
+.dentist-selected-times__row button:hover { background: #fff3ed; }
+.dentist-selected-times__row button span { color: #76001c; font-size: 1rem; line-height: .8; }
+.dentist-selected-times__row small { padding-top: 5px; color: #736b6b; font-size: .73rem; }
+.dentist-dialog__actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; }
+.dentist-dialog__actions button { padding: 9px 14px; }
+
+@media (min-width: 761px) and (max-height: 650px) {
+  .dentist-page { padding-top: 12px; padding-bottom: 12px; }
+  .dentist-page .secretary-page__heading { margin-bottom: 11px; }
+  .dentist-page .secretary-page__heading h1 { font-size: 2.15rem; }
+  .dentist-stats .secretary-panel { padding-top: 10px; padding-bottom: 10px; }
+  .dentist-quick-links { margin-top: 10px; }
+  .dentist-quick-links a { gap: 4px; padding: 11px 16px; }
+  .dentist-page .secretary-section { margin-top: 12px; }
+  .dentist-page .secretary-list-item { padding: 9px 12px; }
+}
+
+@media (max-width: 760px) {
+  .dentist-page { padding-top: 14px; }
+  .dentist-appointment-list, .dentist-availability-list { grid-template-columns: 1fr; }
+  .dentist-quick-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dentist-quick-links { gap: 8px; margin-top: 10px; }
+  .dentist-quick-links a { padding: 12px 14px; }
+  .dentist-quick-links a span { display: none; }
+  .dentist-tabs { justify-content: space-between; gap: 4px; }
+  .dentist-tabs button { font-size: .72rem; }
+  .dentist-name-search { width: 100%; }
+  .dentist-period__fields { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .dentist-period .secretary-button, .dentist-period__clear { width: 100%; }
+  .dentist-availability-results__heading { align-items: start; flex-direction: column; gap: 3px; }
+  .dentist-availability-results__heading p { white-space: normal; }
+}
+
+@media (max-width: 480px) {
+  .dentist-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .dentist-stats .secretary-stat { padding: 9px; }
+  .dentist-stats .secretary-stat span { font-size: .66rem; }
+  .dentist-stats .secretary-stat strong { font-size: 1.15rem; }
+  .dentist-stats .secretary-stat small { font-size: .59rem; }
+  .dentist-period { padding: 12px; }
+  .dentist-day { padding: 13px; }
+  .dentist-day__footer { align-items: stretch; flex-direction: column; }
+  .dentist-day__actions { align-self: flex-end; }
+  .dentist-interval__fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dentist-interval__fields button { justify-content: center; }
+  .dentist-dialog { padding: 19px 18px; }
+}
+
+@media (max-width: 760px) and (max-height: 740px) {
+  .dentist-quick-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dentist-quick-links a { gap: 4px; padding: 10px; }
+  .dentist-quick-links strong { font-size: 1rem; }
+  .dentist-quick-links a span { display: none; }
+  .dentist-quick-links b { font-size: .7rem; }
+  .dentist-page .secretary-section { margin-top: 10px; }
+  .dentist-page .secretary-list-item { padding: 8px 9px; }
+  .dentist-page .secretary-section .secretary-list-item:nth-child(n+2) { display: none; }
+}
+
+@media (min-width: 761px) and (max-height: 800px) {
+  .dentist-quick-links { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .dentist-quick-links a { padding: 12px 13px; }
+  .dentist-quick-links strong { font-size: 1.05rem; }
+}

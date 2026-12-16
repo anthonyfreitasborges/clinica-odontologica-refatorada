@@ -1,0 +1,21 @@
+name: clinica-odontologica-sf
+
+services:
+  mariadb:
+    image: mariadb:11
+    ports:
+      - "127.0.0.1:33306:3306"
+
+    environment:
+      MARIADB_DATABASE: clinicaodontologica
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?Defina DB_ROOT_PASSWORD}
+      MARIADB_USER: ${DB_USER:-clinica}
+      MARIADB_PASSWORD: ${DB_PASSWORD:?Defina DB_PASSWORD}
+
+    volumes:
+      - mariadb_data:/var/lib/mysql
+
+    restart: unless-stopped
+
+volumes:
+  mariadb_data:
